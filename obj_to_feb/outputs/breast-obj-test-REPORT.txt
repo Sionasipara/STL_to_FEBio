@@ -1,0 +1,38 @@
+OBJ to FEBio test-model report
+
+fat_source=C:\Users\siona\AppData\Local\Temp\subcutaneous_fat (2).obj
+parenchyma_source=C:\Users\siona\AppData\Local\Temp\parenchyma (2).obj
+roi_source=C:\Users\siona\AppData\Local\Temp\roi_segment (2).obj
+fat_sha256=4e4035618776ccaa37e7e4c2b7c3a833b127e88cd65ab6a64dbaf7c6d2f8b97f
+parenchyma_sha256=9f252eb8cb1b3911fee7fc686e953e8e90023f70f059d113b43690a98f055a0f
+roi_sha256=bbde216c3aed31a6797ed0228cf26ef4f68c1c4815f92e775db3459a9dd18dcc
+target_edge=4.0
+requested_outer_voxel_repair_pitch=2.0
+actual_outer_voxel_repair_pitch=2.25
+outer_source_volume=1597890.99
+outer_repaired_volume=1946406.74
+nodes=77118
+tetrahedra=312187
+subcutaneous_fat_tetrahedra=290051
+parenchyma_tetrahedra=21046
+roi_tetrahedra=1090
+subcutaneous_fat_volume=1833019.21
+parenchyma_volume=111488.241
+roi_volume=1899.28918
+reoriented_tetrahedra=0
+tet_quality_percentiles=0.0743705,0.338995,0.481252,0.780702,0.931093,0.966703,1
+boundary_faces=106526
+chest_wall_nodes=2343
+posterior_rule=y:max:band=20.0:extreme=59.625
+gravity=-9.81 along y
+fat_input_components=62
+fat_degenerate_triangles_removed=94
+parenchyma_degenerate_triangles_removed=161
+roi_degenerate_triangles_removed=0
+parenchyma_components_retained=6
+roi_components_retained=1
+parenchyma_component_audit_faces_volume_open_edges=[(36002, 104309.2471400318, 0), (27724, 75907.24280104603, 0), (386, 168.85546220300753, 0), (276, 104.05051195877782, 0), (276, 30.783230662122676, 0), (196, 31.582683624942767, 0), (120, 3.997273173628191e-05, 0), (120, 1.2057981249474077, 0), (94, 1.2341897167089666e-05, 0), (92, 1.294818859611581e-08, 0), (80, 4.671743831787226e-10, 0), (72, 1.4545229935203852e-11, 0), (68, 9.173606234655639e-14, 0), (56, 2.2291411525822866e-10, 0), (44, 9.83034836192652e-10, 4), (40, 1.5299311956206621e-09, 10), (36, 7.475501551628845e-15, 0), (35, 4.870953898166157e-10, 3), (34, 1.517571324595836e-10, 6), (31, 1.2636359754639766e-10, 23), (27, 1.9271759383794693e-09, 7), (26, 6.53767022533787e-10, 4), (25, 2.641943355289634e-10, 7), (24, 2.6142871201144666e-10, 6), (22, 4.6444329842179555e-15, 0), (22, 7.486601036080459e-10, 16), (22, 3.141112200941973e-10, 6), (20, 6.78824544029508e-10, 28), (19, 4.605109320489092e-11, 15), (19, 2.1020273971733236e-10, 25), (16, 3.284410460418668e-16, 0), (15, 7.798670715380212e-10, 19), (13, 4.842835890140451e-11, 7), (9, 5.869412988042956e-10, 17), (9, 6.142626634965208e-10, 13), (8, 4.163336673216582e-17, 0), (8, 1.0339757656912846e-25, 4), (8, 2.3129647345867335e-17, 2), (3, 2.1711452861256192e-10, 7)]
+roi_component_audit_faces_volume_open_edges=[(2228, 4350.860164406121, 0)]
+
+WARNING: Units are assumed to be millimetres. Materials, posterior axis, restraint, gravity direction,
+reference configuration and lack of skin/contact are provisional research assumptions requiring validation.

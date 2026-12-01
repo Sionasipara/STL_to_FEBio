@@ -21,6 +21,8 @@ FEBio 4 .feb mesh
 optional uniform FEBio remesh
 ```
 
+For new OBJ segmentations, `obj_to_feb/obj_to_feb.py` provides a separate direct route from registered surfaces to a labelled `.msh` and provisional `.feb`, without the legacy BVM intermediate.
+
 These are research preprocessing utilities. Their output is not clinically validated and must not be used for diagnosis, treatment planning, surgical navigation, or patient-specific prediction without appropriate verification and validation.
 
 ## Repository structure
@@ -35,6 +37,9 @@ FEBio_Volumetric_Mesh_Gen/
 |   `-- README.md
 |-- remesh/
 |   |-- uniform_remesh_febio.py
+|   `-- README.md
+|-- obj_to_feb/
+|   |-- obj_to_feb.py
 |   `-- README.md
 `-- README.md
 ```
@@ -58,6 +63,12 @@ See [`bvm_to_feb/README.md`](bvm_to_feb/README.md) for the binary layout, comman
 [`remesh/uniform_remesh_febio.py`](remesh/uniform_remesh_febio.py) remeshes an existing compatible FEBio model using Gmsh, transfers tissue labels, reconstructs chest-wall and anchor sets, rebuilds a skin shell and generates mesh-quality metrics.
 
 See [`remesh/README.md`](remesh/README.md) for usage and requirements.
+
+### Direct OBJ to FEBio test model
+
+[`obj_to_feb/obj_to_feb.py`](obj_to_feb/obj_to_feb.py) cleans registered fat, parenchyma and ROI OBJ surfaces, tetrahedralizes the largest closed fat exterior, transfers internal labels by centroid containment and writes both a labelled mesh and a provisional FEBio test model.
+
+See [`obj_to_feb/README.md`](obj_to_feb/README.md) for assumptions, commands, generated mechanics and mandatory validation.
 
 ## Current end-to-end status
 

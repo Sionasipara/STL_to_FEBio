@@ -1,0 +1,5 @@
+
+# Large FEBio simulation outputs
+obj_to_feb/outputs/*.xplt
+obj_to_feb/outputs/*-energy-out.txt
+obj_to_feb/outputs/*-disp-out.txt
